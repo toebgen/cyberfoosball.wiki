@@ -6,7 +6,7 @@ For any details please follow a tutorial such as the [Flask Mega-Tutorial](https
 
 If you are using Python 3.4, then cd into the webserver folder and then create a virtual environment with the following command:
 
-    $ python -m venv flask
+    $ python3 -m venv flask
 
 ## Collection of (feature) ideas
 * Avatar for users
