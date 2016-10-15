@@ -1,5 +1,3 @@
-# Webserver
-
 The web application is implemented using the [Flask](http://flask.pocoo.org/) web framework.
 Will be deployed on [Heroku](https://heroku.com/).
 
